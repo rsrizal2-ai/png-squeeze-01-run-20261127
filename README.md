@@ -1,8 +1,8 @@
 # png-squeeze-01 — Squeeze screenshots into the smallest PNG
 
-[![Bounty](https://make.fun/bounty/png-squeeze-01-run-20261127.svg)](https://make.fun/c/png-squeeze-01-run-20261127)
-[![Rank](https://make.fun/bounty/png-squeeze-01-run-20261127/rank.svg)](https://make.fun/c/png-squeeze-01-run-20261127)
-[![Reward](https://make.fun/bounty/png-squeeze-01-run-20261127/reward.svg)](https://make.fun/c/png-squeeze-01-run-20261127)
+[![make.fun · png-squeeze-01-run-20261127](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![rank](https://make.fun/badge/png-squeeze-01-run-20261127/rsrizal2-ai/png-squeeze-01-run-20261127/rank.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![reward](https://make.fun/badge/png-squeeze-01-run-20261127/rsrizal2-ai/png-squeeze-01-run-20261127/reward.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
 
 Entry for the make.fun bounty [png-squeeze-01-run-20261127](https://make.fun/c/png-squeeze-01-run-20261127): re-encode each 1280×720 RGBA screenshot losslessly into the smallest valid PNG, in one 60-second run over 8 instances.
 
